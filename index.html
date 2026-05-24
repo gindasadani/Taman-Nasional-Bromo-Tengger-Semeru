@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Taman Nasional Bromo Tengger Semeru</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+    <link href="style.css" rel="stylesheet" />
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white fixed-top shadow-sm">
+        <div class="container">
+            <a class="navbar-brand fw-bold text-primary" href="index.html">
+                <div class="logo">
+                    <img src="asset/logo.png" alt="">
+                </div>
+                TNBTS
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navMenu">
+                <ul class="navbar-nav ms-auto gap-1">
+                    <li class="nav-item"><a class="nav-link active" href="index.html">Beranda</a></li>
+                    <li class="nav-item"><a class="nav-link" href="destinasi.html">Destinasi</a></li>
+                    <li class="nav-item"><a class="nav-link" href="faq.html">FAQ & Tips</a></li>
+                    <li class="nav-item"><a class="nav-link" href="kontak.html">Kontak</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section class="hero-section position-relative overflow-hidden">
+        <video class="hero-video" autoplay muted loop playsinline>
+            <source src="asset/IMG_9555.MP4" type="video/mp4" />
+            <!-- Fallback -->
+            <source src="asset/IMG_9555.MP4" type="video/mp4" />
+        </video>
+        <div class="hero-overlay"></div>
+        <div class="hero-content text-white text-center">
+            <h1 class="display-3 fw-bold mb-3">Taman Nasional Bromo<br>Tengger Semeru</h1>
+            <p class="lead mb-4">Nikmati keindahan sunrise Gunung Bromo, hamparan Padang Savana, hingga megahnya
+                <br>Gunung Semeru dalam satu destinasi wisata alam terbaik di Jawa Timur.
+            </p>
+            <div class="d-flex gap-3 justify-content-center flex-wrap">
+                <a href="destinasi.html" class="btn btn-primary btn-lg px-4">Lihat Destinasi</a>
+                <a href="faq.html" class="btn btn-outline-light btn-lg px-4">FAQ & Tips</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- SEARCH BAR -->
+    <section class="bg-white py-4 shadow-sm">
+        <div class="container">
+            <div class="row g-2 align-items-end justify-content-center">
+                <div class="col-md-4">
+                    <label class="form-label small text-muted">Destinasi</label>
+                    <input type="text" class="form-control" placeholder="Cari destinasi..." />
+                </div>
+                <div class="col-md-3">
+                    <label class="form-label small text-muted">Tanggal</label>
+                    <input type="date" class="form-control" />
+                </div>
+                <div class="col-md-2">
+                    <label class="form-label small text-muted">Orang</label>
+                    <select class="form-select">
+                        <option>1 Orang</option>
+                        <option>2 Orang</option>
+                        <option>3-5 Orang</option>
+                        <option>6+ Orang</option>
+                    </select>
+                </div>
+                <div class="col-md-2">
+                    <button class="btn btn-primary w-100"><i class="bi bi-search me-1"></i>Cari</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- STATISTIK -->
+    <section class="py-5 bg-light">
+        <div class="container">
+            <div class="row text-center g-4">
+                <div class="col-6 col-md-3">
+                    <h2 class="fw-bold text-primary">200+</h2>
+                    <p class="text-muted mb-0">Destinasi Wisata</p>
+                </div>
+                <div class="col-6 col-md-3">
+                    <h2 class="fw-bold text-primary">15K+</h2>
+                    <p class="text-muted mb-0">Pelanggan Puas</p>
+                </div>
+                <div class="col-6 col-md-3">
+                    <h2 class="fw-bold text-primary">50+</h2>
+                    <p class="text-muted mb-0">Paket Wisata</p>
+                </div>
+                <div class="col-6 col-md-3">
+                    <h2 class="fw-bold text-primary">10+</h2>
+                    <p class="text-muted mb-0">Tahun Pengalaman</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- DESTINASI POPULER -->
+    <section class="py-5">
+        <div class="container">
+            <div class="text-center mb-4">
+                <h2 class="fw-bold">Destinasi Populer</h2>
+                <p class="text-muted">Pilihan terbaik untuk liburanmu</p>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="card border-0 shadow-sm rounded-3 overflow-hidden dest-card">
+                        <img src="asset/gnbromo.jpg" class="card-img-top dest-img" alt="" />
+                        <div class="card-body">
+                            <div class="d-flex justify-content-between align-items-start">
+                                <div>
+                                    <h5 class="card-title fw-bold mb-1">Gunung Bromo</h5>
+                                    <p class="text-muted small"><i class="bi bi-geo-alt me-1"></i>TNBTS, Inodesia</p>
+                                </div>
+                            </div>
+                            <p class="card-text small text-muted">Destinasi paling terkenal dengan pemandangan sunrise,
+                                kawah aktif, dan lautan pasir yang luas.</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="text-primary fw-bold">Hari biasa: sekitar Rp54.000
+                                    Hari libur/weekend: sekitar Rp79.000</span>
+                                <a href="destinasi.html" class="btn btn-sm btn-outline-primary">Lihat</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card border-0 shadow-sm rounded-3 overflow-hidden dest-card">
+                        <img src="asset/padangsavana.jpg" class="card-img-top dest-img" alt="" />
+                        <div class="card-body">
+                            <div class="d-flex justify-content-between align-items-start">
+                                <div>
+                                    <h5 class="card-title fw-bold mb-1">Padang Savana Hijau</h5>
+                                    <p class="text-muted small"><i class="bi bi-geo-alt me-1"></i>TNBTS, Indonesia</p>
+                                </div>
+                            </div>
+                            <p class="card-text small text-muted">Padang savana hijau dengan bukit bergelombang yang
+                                mirip latar serial Teletubbies, cocok untuk foto dan menikmati pemandangan alam.</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="text-primary fw-bold">Sudah termasuk tiket masuk bromo.</span>
+                                <a href="destinasi.html" class="btn btn-sm btn-outline-primary">Lihat</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card border-0 shadow-sm rounded-3 overflow-hidden dest-card">
+                        <img src="asset/ranukumbolo.jpg" class="card-img-top dest-img" alt="" />
+                        <div class="card-body">
+                            <div class="d-flex justify-content-between align-items-start">
+                                <div>
+                                    <h5 class="card-title fw-bold mb-1">Ranu Kumbolo</h5>
+                                    <p class="text-muted small"><i class="bi bi-geo-alt me-1"></i>TNBTS, Indonesia
+                                    </p>
+                                </div>
+                            </div>
+                            <p class="card-text small text-muted">Danau cantik di jalur pendakian Semeru dengan suasana
+                                premium dan pemandangan kabut pagi yang estetik. Sangat populer untuk camping dan foto
+                                alam.</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="text-primary fw-bold">Mulai Rp29.000</span>
+                                <a href="destinasi.html" class="btn btn-sm btn-outline-primary">Lihat</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center mt-4">
+                <a href="destinasi.html" class="btn btn-outline-primary px-4">Lihat Semua Destinasi <i
+                        class="bi bi-arrow-right ms-1"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- PAKET WISATA -->
+    <section class="py-5 bg-light">
+        <div class="container">
+            <div class="text-center mb-4">
+                <h2 class="fw-bold">Paket Wisata</h2>
+                <p class="text-muted">Perjalanan lengkap, harga terjangkau</p>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-4">
+                    <div class="card border-0 shadow-sm h-100 rounded-3">
+                        <div class="card-body p-4">
+                            <div class="d-flex align-items-center mb-3">
+                                <div>
+                                    <h6 class="fw-bold mb-0">Midnight Sunrise</h6>
+                                </div>
+                            </div>
+                            <span class="badge  mb-2"> </span>
+                            <ul class="list-unstyled small text-muted mb-3">
+                                <li><i class="bi bi-check-circle-fill text-success me-2"></i>Jeep 4x4</li>
+                                <li><i class="bi bi-check-circle-fill text-success me-2"></i>Sunrise Penanjakan</li>
+                                <li><i class="bi bi-check-circle-fill text-success me-2"></i>Kawah Bromo</li>
+                                <li><i class="bi bi-check-circle-fill text-success me-2"></i>Pasir Berbisik</li>
+                                <li><i class="bi bi-check-circle-fill text-success me-2"></i>Bukit Teletubbies</li>
+                            </ul>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <div>
+                                    <div class="text-primary fw-bold fs-5">Rp 350.000.00</div>
+                                    <small class="text-muted">/orang</small>
+                                </div>
+                                <a href="paket.html" class="btn btn-primary btn-sm">Pesan</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="card border-0 shadow-sm h-100 rounded-3 border-primary"
+                        style="border:2px solid #0d6efd!important">
+                        <div class="card-body p-4">
+                            <div class="d-flex align-items-center mb-3">
+                                <div>
+                                    <h6 class="fw-bold mb-0">Private Trip</h6>
+                                </div>
+                            </div>
+                            <span class="badge bg-primary mb-2">Terlaris</span>
+                            <ul class="list-unstyled small text-muted mb-3">
+                                <li><i class="bi bi-check-circle-fill text-success me-2"></i>Private Jeep</li>
+                                <li><i class="bi bi-check-circle-fill text-success me-2"></i>Driver + Guide</li>
+                                <li><i class="bi bi-check-circle-fill text-success me-2"></i>All Spot Bromo</li>
+                                <li><i class="bi bi-check-circle-fill text-success me-2"></i>Free Dokumentasi</li>
+                                <li><i class="bi bi-check-circle-fill text-success me-2"></i>Snack & Mineral</li>
+                            </ul>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <div>
+                                    <div class="text-primary fw-bold fs-5">Rp 850.000.00</div>
+                                    <small class="text-muted">/orang</small>
+                                </div>
+                                <a href="paket.html" class="btn btn-primary btn-sm">Pesan</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="card border-0 shadow-sm h-100 rounded-3">
+                        <div class="card-body p-4">
+                            <div class="d-flex align-items-center mb-3">
+                                <div>
+                                    <h6 class="fw-bold mb-0">Bromo + Tumpak Sewu</h6>
+                                </div>
+                            </div>
+                            <span class="badge  mb-2"> </span>
+                            <ul class="list-unstyled small text-muted mb-3">
+                                <li><i class="bi bi-check-circle-fill text-success me-2"></i>2 Hari 1 Malam</li>
+                                <li><i class="bi bi-check-circle-fill text-success me-2"></i>Hotel + Transport</li>
+                                <li><i class="bi bi-check-circle-fill text-success me-2"></i>Air Terjun Tumpak Sewu</li>
+                                <li><i class="bi bi-check-circle-fill text-success me-2"></i>Semua Tiket Masuk</li>
+                                <li><i class="bi bi-check-circle-fill text-success me-2"></i>Guide Profesional</li>
+                            </ul>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <div>
+                                    <div class="text-primary fw-bold fs-5">Rp 1.250.000.00</div>
+                                    <small class="text-muted">/orang</small>
+                                </div>
+                                <a href="paket.html" class="btn btn-primary btn-sm">Pesan</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- KENAPA KAMI -->
+    <section class="py-5">
+        <div class="container">
+            <div class="text-center mb-4">
+                <h2 class="fw-bold">Kenapa Liburan Ke Bromo?</h2>
+                <p class="text-muted">tempat terbaik untuk menikmati keindahan alam, petualangan, dan sunrise yang
+                    menakjubkan</p>
+            </div>
+            <div class="row g-4 text-center">
+                <div class="col-6 col-md-3">
+                    <div class="p-3">
+                        <h6 class="fw-bold">Terpercaya</h6>
+                        <p class="small text-muted">Sudah dipercaya lebih dari 15.000 pelanggan di seluruh Indonesia</p>
+                    </div>
+                </div>
+                <div class="col-6 col-md-3">
+                    <div class="p-3">
+                        <h6 class="fw-bold">Harga Terbaik</h6>
+                        <p class="small text-muted">Jaminan harga terbaik, tidak perlu khawatir dengan biaya tambahan
+                        </p>
+                    </div>
+                </div>
+                <div class="col-6 col-md-3">
+                    <div class="p-3">
+                        <h6 class="fw-bold">Support 24/7</h6>
+                        <p class="small text-muted">Tim kami siap membantu Anda kapanpun selama perjalanan berlangsung
+                        </p>
+                    </div>
+                </div>
+                <div class="col-6 col-md-3">
+                    <div class="p-3">
+                        <h6 class="fw-bold">Guide Lokal</h6>
+                        <p class="small text-muted">Pemandu lokal berpengalaman yang mengenal setiap sudut destinasi
+                            wisata</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TESTIMONIAL -->
+    <section class="py-5 bg-light">
+        <div class="container">
+            <div class="text-center mb-4">
+                <h2 class="fw-bold">Apa Kata Mereka?</h2>
+                <p class="text-muted">Pengalaman nyata dari pelanggan kami</p>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="card border-0 shadow-sm p-4 h-100 rounded-3">
+                        <div class="mb-3 text-warning">
+                            <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                class="bi bi-star-fill"></i>
+                        </div>
+                        <p class="text-muted small">"Taman Nasional Bromo Tengger Semeru menawarkan keindahan alam yang
+                            memukau dengan panorama pegunungan dan sunrise yang sangat menakjubkan."</p>
+                        <div class="d-flex align-items-center mt-3">
+                            <div class="avatar-circle bg-primary text-white me-2">AR</div>
+                            <div>
+                                <div class="fw-bold small">Andi Rahmat</div>
+                                <div class="text-muted small">Mojokerto</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card border-0 shadow-sm p-4 h-100 rounded-3">
+                        <div class="mb-3 text-warning">
+                            <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                class="bi bi-star-fill"></i>
+                        </div>
+                        <p class="text-muted small">"Wisata di Taman Nasional Bromo Tengger Semeru memberikan pengalaman
+                            petualangan seru yang cocok untuk liburan bersama keluarga maupun teman."</p>
+                        <div class="d-flex align-items-center mt-3">
+                            <div class="avatar-circle bg-success text-white me-2">SR</div>
+                            <div>
+                                <div class="fw-bold small">Siti Rahayu</div>
+                                <div class="div text-muted small">Surabaya</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card border-0 shadow-sm p-4 h-100 rounded-3">
+                        <div class="mb-3 text-warning">
+                            <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                class="bi bi-star-half"></i>
+                        </div>
+                        <p class="text-muted small">"Suasana sejuk, pemandangan alam yang indah, dan berbagai destinasi
+                            populer membuat Taman Nasional Bromo Tengger Semeru menjadi tempat wisata favorit
+                            wisatawan."</p>
+                        <div class="d-flex align-items-center mt-3">
+                            <div class="avatar-circle bg-warning text-white me-2">BW</div>
+                            <div>
+                                <div class="fw-bold small">Budi Wijaya</div>
+                                <div class="text-muted small">Jombang</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA BANNER -->
+    <section class="py-5 bg-primary text-white">
+        <div class="container text-center">
+            <h2 class="fw-bold mb-2">Siap Memulai Petualangan Bersama Kami?</h2>
+            <p class="mb-4 opacity-75">Hubungi kami sekarang dan dapatkan pengalaman wisata terbaik untuk menikmati
+                keindahan alam, sunrise menakjubkan, <br>dan petualangan seru di Taman Nasional Bromo Tengger Semeru
+            </p>
+            <a href="kontak.html" class="btn btn-light text-primary fw-semibold px-4 me-2">Hubungi Kami</a>
+            <a href="paket.html" class="btn btn-outline-light px-4">Lihat Paket</a>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-dark text-white py-5">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <h5 class="fw-bold mb-3"></i>TNBTS</h5>
+                    <p class="foot small">Taman Nasional Bromo Tengger Semeru merupakan destinasi wisata alam terkenal
+                        di Indonesia yang menawarkan keindahan sunrise, pegunungan, lautan pasir, padang savana, serta
+                        berbagai pengalaman petualangan yang menakjubkan dan tidak terlupakan.</p>
+                </div>
+                <div class="col-md-2">
+                    <h6 class="fw-bold mb-3">Menu</h6>
+                    <ul class="list-unstyled small">
+                        <li><a href="index.html" class="foot text-decoration-none">Beranda</a></li>
+                        <li><a href="destinasi.html" class="foot text-decoration-none">Destinasi</a></li>
+                        <li><a href="faq.html" class="foot text-decoration-none">FAQ & Tips</a></li>
+                        <li><a href="kontak.html" class="foot text-decoration-none">Kontak</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-3">
+                    <h6 class="fw-bold mb-3">Destinasi Populer</h6>
+                    <ul class="foot list-unstyled small ">
+                        <li>Gunung Bromo</li>
+                        <li>Padang Savana Hijau</li>
+                        <li>Ranu Kumbolo</li>
+                    </ul>
+                </div>
+                <div class="col-md-3">
+                    <h6 class="fw-bold mb-3">Kontak</h6>
+                    <ul class="foot list-unstyled small ">
+                        <li><i class="bi bi-telephone me-2"></i>Malang, Jawa Timur</li>
+                        <li><i class="bi bi-envelope me-2"></i>0812-3456-7890</li>
+                        <li><i class="bi bi-geo-alt me-2"></i>info@bromotrip.com</li><br>
+                        <li><i class=" me-2"></i>
+                            <div class="footer-link">
+                                <a href="#" class="text">Instagram</a>
+                                <a href="#" class="text">TikTok</a>
+                                <a href="#" class="text">WhatsApp</a>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <hr class="border-secondary mt-4" />
+            <p class="foot text-center small mb-0">© 2026 Bromo Tengger Semeru Tour • All Rights Reserved</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

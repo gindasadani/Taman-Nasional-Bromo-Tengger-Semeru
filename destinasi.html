@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NusaJelajah - Destinasi</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+    <link href="style.css" rel="stylesheet" />
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white fixed-top shadow-sm">
+        <div class="container">
+            <a class="navbar-brand fw-bold text-primary" href="index.html">
+                <div class="logo">
+                    <img src="asset/logo.png" alt="" >
+                </div>
+                TNBTS
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navMenu">
+                <ul class="navbar-nav ms-auto gap-1">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Beranda</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="destinasi.html">Destinasi</a></li>
+                    <li class="nav-item"><a class="nav-link" href="faq.html">FAQ & Tips</a></li>
+                    <li class="nav-item"><a class="nav-link" href="kontak.html">Kontak</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- PAGE HERO -->
+    <section class="page-hero text-center">
+        <div class="container">
+            <h1 class="fw-bold display-5">Jelajahi Wisata Bromo</h1>
+            <div class="section-divider"></div>
+            <p class="text-muted">Temukan spot terbaik di Taman Nasional Bromo Tengger Semeru </p>
+        </div>
+    </section>
+
+    <!-- FILTER & SEARCH -->
+    <section class="py-4 bg-white border-bottom">
+        <div class="container">
+            <div class="row g-2 align-items-center">
+                <div class="col-md-5">
+                    <div class="input-group">
+                        <span class="input-group-text bg-white"><i class="bi bi-search text-muted"></i></span>
+                        <input type="text" class="form-control border-start-0" placeholder="Cari destinasi..." />
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- DESTINASI GRID -->
+    <section class="py-5">
+        <div class="container">
+            <div class="row g-4">
+
+                <!-- Card 1 -->
+                <div class="col-sm-6 col-lg-4">
+                    <div class="card border-0 shadow-sm rounded-3 overflow-hidden dest-card h-100">
+                        <div class="position-relative">
+                            <img src="asset/gnbromo.jpg" class="card-img-top dest-img" alt="Bali" />
+                        </div>
+                        <div class="card-body">
+                            <h5 class="fw-bold mb-1">Penanjakan 1</h5>
+                            <p class="text-muted small mb-2"><i class="bi bi-geo-alt me-1"></i>TNBTS, indonesia</p>
+                            <p class="small text-muted">Penanjakan 1 Bromo merupakan spot terbaik untuk menikmati
+                                sunrise di kawasan Taman Nasional Bromo Tengger Semeru dengan pemandangan Gunung Bromo,
+                                lautan awan, dan pegunungan yang sangat menakjubkan.</p>
+                            <div class="d-flex justify-content-between align-items-center mt-3">
+                                <div>
+                                    <span class="text-warning small"><i class="bi bi-star-fill"></i> 4.9</span>
+                                    <span class="text-muted small ms-1">(2.4k ulasan)</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="col-sm-6 col-lg-4">
+                    <div class="card border-0 shadow-sm rounded-3 overflow-hidden dest-card h-100">
+                        <div class="position-relative">
+                            <img src="asset/ranukumbolo.jpg" class="card-img-top dest-img" alt="" />
+                        </div>
+                        <div class="card-body">
+                            <h5 class="fw-bold mb-1">Ranu Kumbolo</h5>
+                            <p class="text-muted small mb-2"><i class="bi bi-geo-alt me-1"></i>TNBTS, Inonesia</p>
+                            <p class="small text-muted">Danau cantik di jalur pendakian Semeru dengan suasana premium
+                                dan pemandangan kabut pagi yang estetik. Sangat populer untuk camping dan foto alam.</p>
+                            <div class="d-flex justify-content-between align-items-center mt-3">
+                                <div>
+                                    <span class="text-warning small"><i class="bi bi-star-fill"></i> 4.8</span>
+                                    <span class="text-muted small ms-1">(1.8k ulasan)</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="col-sm-6 col-lg-4">
+                    <div class="card border-0 shadow-sm rounded-3 overflow-hidden dest-card h-100">
+                        <div class="position-relative">
+                            <img src="asset/padangsavana.jpg" class="card-img-top dest-img" alt="Raja Ampat" />
+                        </div>
+                        <div class="card-body">
+                            <h5 class="fw-bold mb-1">Padang Savana Hijau</h5>
+                            <p class="text-muted small mb-2"><i class="bi bi-geo-alt me-1"></i>TNBTS, Indonesia
+                            </p>
+                            <p class="small text-muted">Padang savana hijau dengan bukit bergelombang yang mirip latar
+                                serial Teletubbies, cocok untuk foto dan menikmati pemandangan alam.</p>
+                            <div class="d-flex justify-content-between align-items-center mt-3">
+                                <div>
+                                    <span class="text-warning small"><i class="bi bi-star-fill"></i> 5.0</span>
+                                    <span class="text-muted small ms-1">(980 ulasan)</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="col-sm-6 col-lg-4">
+                    <div class="card border-0 shadow-sm rounded-3 overflow-hidden dest-card h-100">
+                        <div class="position-relative">
+                            <img src="asset/Asap Kawah Gunung Bromo.jpg" class="card-img-top dest-img"
+                                alt="Yogyakarta" />
+                        </div>
+                        <div class="card-body">
+                            <h5 class="fw-bold mb-1">,Kawah Bromo</h5>
+                            <p class="text-muted small mb-2"><i class="bi bi-geo-alt me-1"></i>TNBTS, Indonesia</p>
+                            <p class="small text-muted">Kawah Bromo merupakan destinasi utama di kawasan Taman Nasional
+                                Bromo Tengger Semeru yang terkenal dengan pemandangan kawah aktif, lautan pasir, dan
+                                suasana pegunungan yang menakjubkan.</p>
+                            <div class="d-flex justify-content-between align-items-center mt-3">
+                                <div>
+                                    <span class="text-warning small"><i class="bi bi-star-fill"></i> 4.8</span>
+                                    <span class="text-muted small ms-1">(3.1k ulasan)</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 5 -->
+                <div class="col-sm-6 col-lg-4">
+                    <div class="card border-0 shadow-sm rounded-3 overflow-hidden dest-card h-100">
+                        <div class="position-relative">
+                            <img src="asset/download (9).jpg" class="card-img-top dest-img" alt="Labuan Bajo" />
+                        </div>
+                        <div class="card-body">
+                            <h5 class="fw-bold mb-1">Pura Luhur Poten</h5>
+                            <p class="text-muted small mb-2"><i class="bi bi-geo-alt me-1"></i>TNBTS, Indonesia</p>
+                            <p class="small text-muted">Pura Luhur Poten merupakan tempat ibadah suku Tengger yang
+                                berada di tengah lautan pasir Bromo dan memiliki nilai budaya serta sejarah yang khas.
+                            </p>
+                            <div class="d-flex justify-content-between align-items-center mt-3">
+                                <div>
+                                    <span class="text-warning small"><i class="bi bi-star-fill"></i> 4.7</span>
+                                    <span class="text-muted small ms-1">(1.2k ulasan)</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 6 -->
+                <div class="col-sm-6 col-lg-4">
+                    <div class="card border-0 shadow-sm rounded-3 overflow-hidden dest-card h-100">
+                        <div class="position-relative">
+                            <img src="asset/Wisata Populer Pasir Berbisik Bromo.jpg" class="card-img-top dest-img"
+                                alt="Danau Toba" />
+                        </div>
+                        <div class="card-body">
+                            <h5 class="fw-bold mb-1">Pasir Berbisik</h5>
+                            <p class="text-muted small mb-2"><i class="bi bi-geo-alt me-1"></i>TNBTS, Indonesia
+                            </p>
+                            <p class="small text-muted">Pasir Berbisik menawarkan pemandangan lautan pasir luas dengan
+                                suasana eksotis yang sering dijadikan tempat jeep adventure dan fotografi.</p>
+                            <div class="d-flex justify-content-between align-items-center mt-3">
+                                <div>
+                                    <span class="text-warning small"><i class="bi bi-star-fill"></i> 4.6</span>
+                                    <span class="text-muted small ms-1">(870 ulasan)</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-dark text-white py-5">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <h5 class="fw-bold mb-3"></i>TNBTS</h5>
+                    <p class="foot small">Taman Nasional Bromo Tengger Semeru merupakan destinasi wisata alam terkenal
+                        di Indonesia yang menawarkan keindahan sunrise, pegunungan, lautan pasir, padang savana, serta
+                        berbagai pengalaman petualangan yang menakjubkan dan tidak terlupakan.</p>
+                </div>
+                <div class="col-md-2">
+                    <h6 class="fw-bold mb-3">Menu</h6>
+                    <ul class="list-unstyled small">
+                        <li><a href="index.html" class="foot text-decoration-none">Beranda</a></li>
+                        <li><a href="destinasi.html" class="foot text-decoration-none">Destinasi</a></li>
+                        <li><a href="faq.html" class="foot text-decoration-none">FAQ & Tips</a></li>
+                        <li><a href="kontak.html" class="foot text-decoration-none">Kontak</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-3">
+                    <h6 class="fw-bold mb-3">Destinasi Populer</h6>
+                    <ul class="foot list-unstyled small ">
+                        <li>Gunung Bromo</li>
+                        <li>Padang Savana Hijau</li>
+                        <li>Ranu Kumbolo</li>
+                    </ul>
+                </div>
+                <div class="col-md-3">
+                    <h6 class="fw-bold mb-3">Kontak</h6>
+                    <ul class="foot list-unstyled small ">
+                        <li><i class="bi bi-telephone me-2"></i>Malang, Jawa Timur</li>
+                        <li><i class="bi bi-envelope me-2"></i>0812-3456-7890</li>
+                        <li><i class="bi bi-geo-alt me-2"></i>info@bromotrip.com</li><br>
+                        <li><i class=" me-2"></i>
+                            <div class="footer-link">
+                                <a href="#" class="text">Instagram</a>
+                                <a href="#" class="text">TikTok</a>
+                                <a href="#" class="text">WhatsApp</a>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <hr class="border-secondary mt-4" />
+            <p class="foot text-center small mb-0">© 2026 Bromo Tengger Semeru Tour • All Rights Reserved</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        // Filter buttons
+        document.querySelectorAll('.filter-btn').forEach(btn => {
+            btn.addEventListener('click', function () {
+                document.querySelectorAll('.filter-btn').forEach(b => {
+                    b.classList.remove('active', 'btn-primary');
+                    b.classList.add('btn-outline-secondary');
+                });
+                this.classList.add('active', 'btn-primary');
+                this.classList.remove('btn-outline-secondary');
+            });
+        });
+    </script>
+</body>
+
+</html>
